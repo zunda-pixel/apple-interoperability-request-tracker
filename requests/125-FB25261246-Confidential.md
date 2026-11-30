@@ -6,7 +6,7 @@
 | Request ID | FB25261246 |
 | Official page | [https://developer.apple.com/eu-interoperability-request/fb25261246/](https://developer.apple.com/eu-interoperability-request/fb25261246/) |
 | Date Received | October 20, 2026 |
-| Current Status | Phase I |
+| Current Status | Closed |
 | Confidential | Yes |
 
 ## Descriptive Title
