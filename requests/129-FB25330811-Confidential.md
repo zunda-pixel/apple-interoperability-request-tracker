@@ -6,7 +6,7 @@
 | Request ID | FB25330811 |
 | Official page | [https://developer.apple.com/eu-interoperability-request/fb25330811/](https://developer.apple.com/eu-interoperability-request/fb25330811/) |
 | Date Received | October 26, 2026 |
-| Current Status | Phase I |
+| Current Status | Closed |
 | Confidential | Yes |
 
 ## Descriptive Title
