@@ -6,7 +6,7 @@
 | Request ID | FB25519063 |
 | Official page | [https://developer.apple.com/eu-interoperability-request/fb25519063/](https://developer.apple.com/eu-interoperability-request/fb25519063/) |
 | Date Received | November 10, 2026 |
-| Current Status | Phase I |
+| Current Status | Closed |
 | Confidential | Yes |
 
 ## Descriptive Title
