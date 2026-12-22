@@ -149,3 +149,26 @@ collectionView?.verticalScrollIndicatorInsets.top = inset
 This demonstrates that UIScrollEdgeElementContainerInteraction only addresses scroll edge effect participation. It does not provide the behavior requested in FB22730304: a first-class navigation item palette that participates in large-title layout, search bar positioning, scroll-edge appearance transitions, safe-area/content-inset management, and navigation push/pop animations.
 
 Could Apple clarify how UIScrollEdgeElementContainerInteraction is intended to make the custom view automatically follow large-title expansion and collapse in the same way as \_UINavigationBarPalette, without manually reimplementing navigation bar layout behavior?
+
+##### September 1, 2026 — Apple to Developer
+
+Thank you for contacting us. As explained in our communication from 10 June 2026, we reviewed your request and determined that effective interoperability under Article 6(7) DMA exists. This concluded our review under Article 6(7) DMA.
+
+We understand based on your communication of 18 June 2026 that you would like clarifications on how the UIScrollEdgeElementContainerInteraction API can be used to implement your requested use case. We have therefore forwarded your request to our normal WWDR team who will be in touch.
+
+##### November 22, 2026 — Developer to Apple
+
+Thank you for forwarding my question to the WWDR team. I’d like to share the results of testing a public UIKit prototype on an iPhone 16 and an iPhone Duo.
+
+Pull-down stretch. In the original Level 5 public-API sample, the segmented filter control is anchored to the top of the safe area. When I pull down at the top of the list, the navigation bar stretches while the safe-area top stays in place. The filter can then end up above the title and search field. I tested a prototype that observes the collection view’s contentOffset, reads the navigation bar’s frame, and moves the filter to the bar’s bottom edge. In portrait on both the iPhone 16 and iPhone Duo, the filter stayed directly below the search field during the pull-down gesture. The attached portrait screenshots show this placement while the bar is stretched.
+
+Comparison app and prototype source  
+<https://github.com/zunda-pixel/UINavigationBarPalette-UIScrollEdgeElementContainerInteraction-Feedback/issues/2>
+
+Landscape placement on iPhone Duo. After scrolling the Level 5 list in landscape, I observed that the filter appeared lower on the screen in the public-API prototype than in the \_UINavigationBarPalette reference. IMG\_0033.PNG shows the public-API prototype, and IMG\_0034.PNG shows the private palette reference. The screenshots were taken at different scroll offsets, so the placement difference at a matched offset remains unverified.
+
+Question for WWDR. Is there a supported public UIKit API or a recommended view hierarchy that gives a custom filter the same placement as a navigation bar palette in landscape on iPhone Duo and keeps it aligned with the bar during search activation and dismissal and when the navigation bar is shown or hidden? If so, could you share a sample using UISearchController and a custom segmented filter control?
+
+##### December 11, 2026 — Apple to Developer
+
+Thank you for contacting us. We have forwarded your follow-up question to the WWDR team that has already been in touch.
